@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para turistaYaInscripto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="turistaYaInscripto">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "turistaYaInscripto", propOrder = {
@@ -38,11 +38,11 @@ public class TuristaYaInscripto {
 
     /**
      * Obtiene el valor de la propiedad nicknameTurista.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNicknameTurista() {
         return nicknameTurista;
@@ -50,11 +50,11 @@ public class TuristaYaInscripto {
 
     /**
      * Define el valor de la propiedad nicknameTurista.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNicknameTurista(String value) {
         this.nicknameTurista = value;
@@ -62,11 +62,11 @@ public class TuristaYaInscripto {
 
     /**
      * Obtiene el valor de la propiedad nombreSalida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombreSalida() {
         return nombreSalida;
@@ -74,11 +74,11 @@ public class TuristaYaInscripto {
 
     /**
      * Define el valor de la propiedad nombreSalida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombreSalida(String value) {
         this.nombreSalida = value;

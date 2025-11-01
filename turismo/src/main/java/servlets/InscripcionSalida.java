@@ -1,5 +1,11 @@
 package servlets;
 
+import java.io.IOException;
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import java.util.List;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -17,12 +23,6 @@ import soap.salidaTuristica.SalidaTuristicaException_Exception;
 import soap.salidaTuristica.SalidaTuristicaService;
 import soap.salidaTuristica.SalidaTuristicaServiceService;
 
-import java.io.IOException;
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
-import java.util.ArrayList;
-import java.util.List;
-
 
 @WebServlet("/inscripcion-salida")
 public class InscripcionSalida extends HttpServlet {
@@ -31,15 +31,15 @@ public class InscripcionSalida extends HttpServlet {
 	private ActividadTuristicaService actividadPort;
     private SalidaTuristicaService salidaPort;
     private InscripcionService inscripcionPort;
-    
+
     @Override
     public void init() {
         ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
         actividadPort = actividadService.getActividadTuristicaServicePort();
-        
+
         SalidaTuristicaServiceService salidaService = new SalidaTuristicaServiceService();
         salidaPort = salidaService.getSalidaTuristicaServicePort();
-        
+
         InscripcionServiceService inscripcionService = new InscripcionServiceService();
         inscripcionPort = inscripcionService.getInscripcionServicePort();
     }
@@ -47,7 +47,7 @@ public class InscripcionSalida extends HttpServlet {
 
 	public InscripcionSalida() {
 		super();
-		
+
 	}
 
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
@@ -57,7 +57,7 @@ public class InscripcionSalida extends HttpServlet {
 	    String actividadNombre = request.getParameter("actividad");
 
 	    // Trae datos de Actividades, se cargan en el <option> del JSP
-	    List<ActividadTuristicaDto> actividades = cargarActividades(request); 
+	    List<ActividadTuristicaDto> actividades = cargarActividades(request);
 	    List<SalidaTuristicaDto> salidas = new ArrayList<>();
 
 	    // ----------------------------
@@ -119,7 +119,8 @@ public class InscripcionSalida extends HttpServlet {
 
 	protected void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-		// TODO Auto-generated method stub
+		String cantidadStr = request.getParameter("cantidadTuristas");
+		int cantidadTuristas = Integer.parseInt(cantidadStr);
 
 		String salida = request.getParameter("salida");
 		String turista = request.getParameter("turista");
@@ -130,7 +131,7 @@ public class InscripcionSalida extends HttpServlet {
 			return;
 		}
 		try {
-			inscripcionPort.inscribirTurista(turista, salida, 1);
+			inscripcionPort.inscribirTurista(turista, salida, cantidadTuristas);
 			request.setAttribute("mensaje", "✅ Inscripcion registrada correctamente.");
 
 		} catch (InscripcionException_Exception e) {

@@ -1,5 +1,10 @@
 package servlets;
 
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -12,11 +17,6 @@ import soap.usuario.UsuarioException_Exception;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
 /**
  * Servlet implementation class ConsultarUsuarios
  */
@@ -24,14 +24,14 @@ import java.util.Map;
 public class ConsultarUsuarios extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private UsuarioService usuarioPort;
-	
+
 	@Override
     public void init() {
        UsuarioService_Service usuarioService = new UsuarioService_Service();
        usuarioPort = usuarioService.getUsuarioServicePort();
     }
-      
-       
+
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -47,24 +47,27 @@ public class ConsultarUsuarios extends HttpServlet {
 		try {
 			List<UsuarioDto> usuarios = usuarioPort.obtenerListaUsuarios();
 			System.out.println("Cantidad de usuarios obtenidos: " + usuarios.size());
-			
+
 			Map<String, String> usuariosMap = new HashMap<>();
 			for (UsuarioDto u : usuarios) {
-			    if (u instanceof TuristaDto) usuariosMap.put(u.getNickname(), "Turista");
-			    else if (u instanceof ProveedorDto) usuariosMap.put(u.getNickname(), "Proveedor");
+			    if (u instanceof TuristaDto) {
+					usuariosMap.put(u.getNickname(), "Turista");
+				} else if (u instanceof ProveedorDto) {
+					usuariosMap.put(u.getNickname(), "Proveedor");
+				}
 			}
-			
+
 			request.setAttribute("usuarios", usuarios);
 			request.setAttribute("usuariosMap", usuariosMap);
 			request.getRequestDispatcher("/consultar-usuarios.jsp").forward(request, response);
-	
+
 		} catch (UsuarioException_Exception e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 			 request.getRequestDispatcher("/consultar-usuarios.jsp").forward(request, response);
 		}
 		// TODO Auto-generated method stub
-		
+
 	}
 
 	/**

@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para obtenerActividadesPorEstado complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="obtenerActividadesPorEstado">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "obtenerActividadesPorEstado", propOrder = {
@@ -35,11 +35,11 @@ public class ObtenerActividadesPorEstado {
 
     /**
      * Obtiene el valor de la propiedad estado.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getEstado() {
         return estado;
@@ -47,11 +47,11 @@ public class ObtenerActividadesPorEstado {
 
     /**
      * Define el valor de la propiedad estado.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setEstado(String value) {
         this.estado = value;

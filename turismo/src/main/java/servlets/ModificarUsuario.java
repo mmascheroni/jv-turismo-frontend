@@ -1,5 +1,9 @@
 package servlets;
 
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.Map;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -11,19 +15,15 @@ import soap.usuario.UsuarioDto;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-import java.util.HashMap;
-import java.util.Map;
-
 /**
  * Servlet implementation class ModificarUsuario
  */
 @WebServlet("/modificar-usuario")
 public class ModificarUsuario extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-	
+
 	private UsuarioService usuarioPort;
-	
+
 	@Override
     public void init() {
        UsuarioService_Service usuarioService = new UsuarioService_Service();
@@ -51,13 +51,16 @@ public class ModificarUsuario extends HttpServlet {
         try {
             UsuarioDto usuario = usuarioPort.obtenerUsuario(nickname);
             request.setAttribute("usuario", usuario);
-            
+
             Map<String, String> usuarioMap = new HashMap<>();
-            
-            if (usuario instanceof TuristaDto) usuarioMap.put(usuario.getNickname(), "Turista");
-		    else if (usuario instanceof ProveedorDto) usuarioMap.put(usuario.getNickname(), "Proveedor");
+
+            if (usuario instanceof TuristaDto) {
+				usuarioMap.put(usuario.getNickname(), "Turista");
+			} else if (usuario instanceof ProveedorDto) {
+				usuarioMap.put(usuario.getNickname(), "Proveedor");
+			}
             request.setAttribute("usuarioMap", usuarioMap);
-            
+
             request.getRequestDispatcher("/modificar-usuario.jsp").forward(request, response);
         } catch (Exception e) {
             e.printStackTrace();
@@ -85,7 +88,7 @@ public class ModificarUsuario extends HttpServlet {
             UsuarioDto usuarioActual = usuarioPort.obtenerUsuario(nickname);
 
             if (usuarioActual instanceof TuristaDto) {
-             
+
             	usuarioPort.actualizarTurista(
                         nickname,
                         nombre,
@@ -96,7 +99,7 @@ public class ModificarUsuario extends HttpServlet {
                         nacionalidad
                 );
             } else if (usuarioActual instanceof ProveedorDto) {
-                
+
             	usuarioPort.actualizarProveedor(
                         nickname,
                         nombre,
@@ -109,7 +112,7 @@ public class ModificarUsuario extends HttpServlet {
                 );
             }
 
-            
+
             response.sendRedirect("consulta-usuario?nickname=" + nickname);
 
         } catch (Exception e) {

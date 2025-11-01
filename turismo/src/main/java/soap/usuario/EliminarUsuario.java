@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para EliminarUsuario complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="EliminarUsuario">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "EliminarUsuario", propOrder = {
@@ -35,11 +35,11 @@ public class EliminarUsuario {
 
     /**
      * Obtiene el valor de la propiedad nickname.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNickname() {
         return nickname;
@@ -47,11 +47,11 @@ public class EliminarUsuario {
 
     /**
      * Define el valor de la propiedad nickname.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNickname(String value) {
         this.nickname = value;

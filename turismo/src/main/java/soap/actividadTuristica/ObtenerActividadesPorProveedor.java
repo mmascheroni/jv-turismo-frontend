@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para obtenerActividadesPorProveedor complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="obtenerActividadesPorProveedor">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "obtenerActividadesPorProveedor", propOrder = {
@@ -35,11 +35,11 @@ public class ObtenerActividadesPorProveedor {
 
     /**
      * Obtiene el valor de la propiedad nicknameProveedor.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNicknameProveedor() {
         return nicknameProveedor;
@@ -47,11 +47,11 @@ public class ObtenerActividadesPorProveedor {
 
     /**
      * Define el valor de la propiedad nicknameProveedor.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNicknameProveedor(String value) {
         this.nicknameProveedor = value;

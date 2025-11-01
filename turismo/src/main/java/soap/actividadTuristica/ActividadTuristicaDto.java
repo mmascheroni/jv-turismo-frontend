@@ -3,6 +3,7 @@ package soap.actividadTuristica;
 
 import java.util.ArrayList;
 import java.util.List;
+
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlElement;
@@ -11,9 +12,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para actividadTuristicaDto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="actividadTuristicaDto">
  *   <complexContent>
@@ -33,8 +34,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "actividadTuristicaDto", propOrder = {
@@ -63,11 +64,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad ciudad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getCiudad() {
         return ciudad;
@@ -75,11 +76,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad ciudad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setCiudad(String value) {
         this.ciudad = value;
@@ -87,7 +88,7 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public double getCostoPorTurista() {
         return costoPorTurista;
@@ -95,7 +96,7 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public void setCostoPorTurista(double value) {
         this.costoPorTurista = value;
@@ -103,11 +104,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad descripcion.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getDescripcion() {
         return descripcion;
@@ -115,11 +116,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad descripcion.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setDescripcion(String value) {
         this.descripcion = value;
@@ -127,7 +128,7 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public int getDuracionHoras() {
         return duracionHoras;
@@ -135,7 +136,7 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public void setDuracionHoras(int value) {
         this.duracionHoras = value;
@@ -143,11 +144,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad estado.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getEstado() {
         return estado;
@@ -155,11 +156,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad estado.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setEstado(String value) {
         this.estado = value;
@@ -167,11 +168,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad fechaAlta.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaAlta() {
         return fechaAlta;
@@ -179,11 +180,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad fechaAlta.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaAlta(String value) {
         this.fechaAlta = value;
@@ -191,11 +192,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -203,11 +204,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;
@@ -215,11 +216,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad proveedor.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getProveedor() {
         return proveedor;
@@ -227,11 +228,11 @@ public class ActividadTuristicaDto {
 
     /**
      * Define el valor de la propiedad proveedor.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setProveedor(String value) {
         this.proveedor = value;
@@ -239,25 +240,25 @@ public class ActividadTuristicaDto {
 
     /**
      * Gets the value of the salidas property.
-     * 
+     *
      * <p>
      * This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
      * returned list will be present inside the Jakarta XML Binding object.
      * This is why there is not a {@code set} method for the salidas property.
-     * 
+     *
      * <p>
      * For example, to add a new item, do as follows:
      * <pre>
      *    getSalidas().add(newItem);
      * </pre>
-     * 
-     * 
+     *
+     *
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link String }
-     * 
-     * 
+     *
+     *
      * @return
      *     The value of the salidas property.
      */

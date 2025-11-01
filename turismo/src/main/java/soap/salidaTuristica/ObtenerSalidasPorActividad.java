@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para obtenerSalidasPorActividad complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="obtenerSalidasPorActividad">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "obtenerSalidasPorActividad", propOrder = {
@@ -35,11 +35,11 @@ public class ObtenerSalidasPorActividad {
 
     /**
      * Obtiene el valor de la propiedad nombreActividad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombreActividad() {
         return nombreActividad;
@@ -47,11 +47,11 @@ public class ObtenerSalidasPorActividad {
 
     /**
      * Define el valor de la propiedad nombreActividad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombreActividad(String value) {
         this.nombreActividad = value;

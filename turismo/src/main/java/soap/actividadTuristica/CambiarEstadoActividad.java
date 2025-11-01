@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para cambiarEstadoActividad complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="cambiarEstadoActividad">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "cambiarEstadoActividad", propOrder = {
@@ -38,11 +38,11 @@ public class CambiarEstadoActividad {
 
     /**
      * Obtiene el valor de la propiedad nombreActividad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombreActividad() {
         return nombreActividad;
@@ -50,11 +50,11 @@ public class CambiarEstadoActividad {
 
     /**
      * Define el valor de la propiedad nombreActividad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombreActividad(String value) {
         this.nombreActividad = value;
@@ -62,11 +62,11 @@ public class CambiarEstadoActividad {
 
     /**
      * Obtiene el valor de la propiedad nuevoEstado.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNuevoEstado() {
         return nuevoEstado;
@@ -74,11 +74,11 @@ public class CambiarEstadoActividad {
 
     /**
      * Define el valor de la propiedad nuevoEstado.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNuevoEstado(String value) {
         this.nuevoEstado = value;

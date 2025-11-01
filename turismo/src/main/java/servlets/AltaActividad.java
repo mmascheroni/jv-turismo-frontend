@@ -1,5 +1,7 @@
 package servlets;
 
+import java.io.IOException;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -11,8 +13,6 @@ import soap.actividadTuristica.ActividadTuristicaService;
 import soap.actividadTuristica.ActividadTuristicaServiceService;
 import soap.usuario.ProveedorDto;
 
-import java.io.IOException;
-
 /**
  * Servlet implementation class AltaActividad
  */
@@ -20,13 +20,13 @@ import java.io.IOException;
 public class AltaActividad extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private ActividadTuristicaService actividadPort;
-	
+
 	 @Override
     public void init() {
 	 	ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
 	 	actividadPort = actividadService.getActividadTuristicaServicePort();
     }
-       
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -56,7 +56,7 @@ public class AltaActividad extends HttpServlet {
             response.sendRedirect(request.getContextPath() + "/home");
             return;
         }
-        
+
         String nombre = request.getParameter("nombre");
         String descripcion = request.getParameter("descripcion");
         String duracionStr = request.getParameter("duracion");
@@ -77,7 +77,7 @@ public class AltaActividad extends HttpServlet {
         try {
             int duracion = Integer.parseInt(duracionStr);
             double costo = Double.parseDouble(costoStr);
-            
+
             ProveedorDto proveedorDto = (ProveedorDto) session.getAttribute("usuario");
             String nicknameProveedor = proveedorDto.getNickname();
 

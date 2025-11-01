@@ -1,5 +1,10 @@
 package servlets;
 
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -15,11 +20,6 @@ import soap.usuario.UsuarioDto;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
 
 /**
  * Servlet implementation class ConsultaUsuario
@@ -29,18 +29,18 @@ public class ConsultaUsuario extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private UsuarioService usuarioPort;
 	private ActividadTuristicaService  actividadPort;
-	
+
 	@Override
     public void init() {
        UsuarioService_Service usuarioService = new UsuarioService_Service();
        usuarioPort = usuarioService.getUsuarioServicePort();
-       
+
        ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
-       actividadPort = actividadService.getActividadTuristicaServicePort();    
-    
+       actividadPort = actividadService.getActividadTuristicaServicePort();
+
 	}
-	
-       
+
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -62,13 +62,16 @@ public class ConsultaUsuario extends HttpServlet {
         try {
             UsuarioDto usuario = usuarioPort.obtenerUsuario(nickname);
             request.setAttribute("usuario", usuario);
-            
+
             Map<String, String> usuarioMap = new HashMap<>();
-            
-            if (usuario instanceof TuristaDto) usuarioMap.put(usuario.getNickname(), "Turista");
-		    else if (usuario instanceof ProveedorDto) usuarioMap.put(usuario.getNickname(), "Proveedor");
+
+            if (usuario instanceof TuristaDto) {
+				usuarioMap.put(usuario.getNickname(), "Turista");
+			} else if (usuario instanceof ProveedorDto) {
+				usuarioMap.put(usuario.getNickname(), "Proveedor");
+			}
             request.setAttribute("usuarioMap", usuarioMap);
-            
+
             if (usuario instanceof ProveedorDto) {
                 try {
                     List<ActividadTuristicaDto> actividades = actividadPort.obtenerActividadesPorProveedor(nickname);
@@ -77,7 +80,7 @@ public class ConsultaUsuario extends HttpServlet {
                     request.setAttribute("mensajeActividades", e.getMessage());
                 }
             }
-            
+
             request.getRequestDispatcher("/consulta-usuario.jsp").forward(request, response);
         } catch (Exception e) {
             e.printStackTrace();

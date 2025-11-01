@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para iniciarSesion complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="iniciarSesion">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "iniciarSesion", propOrder = {
@@ -38,11 +38,11 @@ public class IniciarSesion {
 
     /**
      * Obtiene el valor de la propiedad nickname.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNickname() {
         return nickname;
@@ -50,11 +50,11 @@ public class IniciarSesion {
 
     /**
      * Define el valor de la propiedad nickname.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNickname(String value) {
         this.nickname = value;
@@ -62,11 +62,11 @@ public class IniciarSesion {
 
     /**
      * Obtiene el valor de la propiedad password.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getPassword() {
         return password;
@@ -74,11 +74,11 @@ public class IniciarSesion {
 
     /**
      * Define el valor de la propiedad password.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setPassword(String value) {
         this.password = value;

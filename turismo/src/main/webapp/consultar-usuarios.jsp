@@ -3,12 +3,11 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
 <%
 if (session.getAttribute("estado_sesion") == null) {
-	// false = no logueado, true = logueado
 	session.setAttribute("estado_sesion", false);
 }
 %>
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <title>Listado de Usuarios</title>
@@ -19,67 +18,50 @@ if (session.getAttribute("estado_sesion") == null) {
 	rel="stylesheet">
 <script
 	src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-<style>
-tr:hover {
-	background-color: #f5f5f5;
-}
-</style>
 </head>
-<body>
-	<jsp:include page="templates/header.jsp" />
-	<main>
 
-		<div class="container mt-4">
-			<h2>Listado de Usuarios</h2>
+<body class="bg-light">
+	<jsp:include page="templates/header.jsp" />
+	<main class="py-4">
+		<div class="container">
+			<h2 class="text-center mb-4">Listado de Usuarios</h2>
 
 			<c:choose>
 				<c:when test="${empty usuarios}">
-					<div class="alert alert-info">No hay usuarios registrados.</div>
+					<div class="alert alert-info text-center shadow-sm">No hay usuarios registrados.</div>
 				</c:when>
 				<c:otherwise>
-
-
-					<table class="table table-striped table-hover mt-3">
-						<thead class="table-dark">
-							<tr>
-								<th>Nickname</th>
-								<th>Nombre</th>
-								<th>Apellido</th>
-								<th>Email</th>
-								<th>Fecha de Nacimiento</th>
-								<th>Nacionalidad</th>
-								<th>Sitio Web</th>
-								<th>Descripción</th>
-							</tr>
-						</thead>
-						<tbody>
-							<c:forEach var="u" items="${usuarios}">
-								<tr style="cursor: pointer;"
-									onclick="window.location='${pageContext.request.contextPath}/consulta-usuario?nickname=${u.nickname}'">
-									<td>${u.nickname}</td>
-									<td>${u.nombre}</td>
-									<td>${u.apellido}</td>
-									<td>${u.email}</td>
-									<td>${u.fechaNac}</td>
-
-									<c:if test="${usuariosMap[u.nickname] == 'Turista'}">
-										<td>${u.nacionalidad}</td>
-										<td></td>
-										<td></td>
-									</c:if>
-
-									<c:if test="${usuariosMap[u.nickname] == 'Proveedor'}">
-										<td></td>
-										<td>${u.linkSitioWeb}</td>
-										<td>${u.descripcionGeneral}</td>
-									</c:if>
+					<!-- Contenedor responsivo -->
+					<div class="table-responsive shadow-sm rounded-3">
+						<table class="table table-hover table-striped align-middle text-center mb-0">
+							<thead class="table-dark">
+								<tr>
+									<th scope="col">Nickname</th>
+									<th scope="col">Nombre</th>
+									<th scope="col">Apellido</th>
+									<th scope="col">Email</th>
 								</tr>
-							</c:forEach>
-						</tbody>
-					</table>
+							</thead>
+							<tbody class="table-group-divider">
+								<c:forEach var="u" items="${usuarios}">
+									<tr role="button" 
+										class="text-nowrap"
+										onclick="window.location='${pageContext.request.contextPath}/consulta-usuario?nickname=${u.nickname}'">
+										<td>${u.nickname}</td>
+										<td>${u.nombre}</td>
+										<td>${u.apellido}</td>
+										<td>${u.email}</td>
+									</tr>
+								</c:forEach>
+							</tbody>
+						</table>
+					</div>
 				</c:otherwise>
 			</c:choose>
+
+			<div class="text-center mt-4">
+				<a href="home.jsp" class="btn btn-secondary px-4"> ← Volver</a>
+			</div>
 		</div>
 	</main>
 	<jsp:include page="templates/footer.jsp" />

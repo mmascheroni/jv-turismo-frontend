@@ -9,9 +9,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para ActualizarProveedorResponse complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="ActualizarProveedorResponse">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ActualizarProveedorResponse", propOrder = {
@@ -37,11 +37,11 @@ public class ActualizarProveedorResponse {
 
     /**
      * Obtiene el valor de la propiedad return.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link ProveedorDto }
-     *     
+     *
      */
     public ProveedorDto getReturn() {
         return _return;
@@ -49,11 +49,11 @@ public class ActualizarProveedorResponse {
 
     /**
      * Define el valor de la propiedad return.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link ProveedorDto }
-     *     
+     *
      */
     public void setReturn(ProveedorDto value) {
         this._return = value;

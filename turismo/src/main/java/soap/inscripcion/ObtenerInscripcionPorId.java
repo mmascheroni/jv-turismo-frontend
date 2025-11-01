@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para obtenerInscripcionPorId complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="obtenerInscripcionPorId">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "obtenerInscripcionPorId", propOrder = {
@@ -35,11 +35,11 @@ public class ObtenerInscripcionPorId {
 
     /**
      * Obtiene el valor de la propiedad idInscripcion.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link Long }
-     *     
+     *
      */
     public Long getIdInscripcion() {
         return idInscripcion;
@@ -47,11 +47,11 @@ public class ObtenerInscripcionPorId {
 
     /**
      * Define el valor de la propiedad idInscripcion.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link Long }
-     *     
+     *
      */
     public void setIdInscripcion(Long value) {
         this.idInscripcion = value;

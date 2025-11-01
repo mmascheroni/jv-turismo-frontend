@@ -1,5 +1,7 @@
 package servlets;
 
+import java.io.IOException;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -12,9 +14,6 @@ import soap.usuario.UsuarioException_Exception;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-import jakarta.servlet.http.HttpSession;
-
 
 /**
  * Servlet implementation class Index
@@ -23,13 +22,13 @@ import jakarta.servlet.http.HttpSession;
 public class Index extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private UsuarioService usuarioPort;
-	
+
 	@Override
     public void init() {
         UsuarioService_Service usuarioService = new UsuarioService_Service();
         usuarioPort = usuarioService.getUsuarioServicePort();
     }
-       
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -65,25 +64,25 @@ public class Index extends HttpServlet {
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		String nickname = request.getParameter("inputNickname");
         String password = request.getParameter("inputPassword");
-        
+
         try {
             UsuarioDto usuario = usuarioPort.iniciarSesion(nickname, password);
 
             HttpSession session = request.getSession(true);
             session.setAttribute("usuario", usuario);
-            session.setAttribute("tipo_usuario", 
+            session.setAttribute("tipo_usuario",
                 (usuario instanceof ProveedorDto) ? "proveedor" : "turista");
             session.setAttribute("estado_sesion", "logueado");
 
-            
+
             response.sendRedirect(request.getContextPath() + "/home");
 
         } catch (UsuarioException_Exception e) {
             request.setAttribute("error", e.getMessage());
             request.getRequestDispatcher("index.jsp").forward(request, response);
         }
-        
-        
+
+
 	}
 
 

@@ -3,6 +3,7 @@ package soap.usuario;
 
 import java.util.ArrayList;
 import java.util.List;
+
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
 import jakarta.xml.bind.annotation.XmlElement;
@@ -11,9 +12,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para turistaDto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="turistaDto">
  *   <complexContent>
@@ -26,8 +27,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "turistaDto", propOrder = {
@@ -44,11 +45,11 @@ public class TuristaDto
 
     /**
      * Obtiene el valor de la propiedad nacionalidad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNacionalidad() {
         return nacionalidad;
@@ -56,11 +57,11 @@ public class TuristaDto
 
     /**
      * Define el valor de la propiedad nacionalidad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNacionalidad(String value) {
         this.nacionalidad = value;
@@ -68,25 +69,25 @@ public class TuristaDto
 
     /**
      * Gets the value of the nombresSalidas property.
-     * 
+     *
      * <p>
      * This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
      * returned list will be present inside the Jakarta XML Binding object.
      * This is why there is not a {@code set} method for the nombresSalidas property.
-     * 
+     *
      * <p>
      * For example, to add a new item, do as follows:
      * <pre>
      *    getNombresSalidas().add(newItem);
      * </pre>
-     * 
-     * 
+     *
+     *
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link String }
-     * 
-     * 
+     *
+     *
      * @return
      *     The value of the nombresSalidas property.
      */

@@ -1,5 +1,7 @@
 package servlets;
 
+import java.io.IOException;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -9,8 +11,6 @@ import soap.usuario.UsuarioException_Exception;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-
 
 /**
  * Servlet implementation class RegistrarTurista
@@ -18,15 +18,15 @@ import java.io.IOException;
 @WebServlet("/registrar-turista")
 public class RegistrarTurista extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-	
+
 	private UsuarioService usuarioPort;
-	
+
 	@Override
     public void init() {
        UsuarioService_Service usuarioService = new UsuarioService_Service();
        usuarioPort = usuarioService.getUsuarioServicePort();
     }
-       
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -58,7 +58,7 @@ public class RegistrarTurista extends HttpServlet {
         String password = request.getParameter("inputPassword");
         String passwordRepetida = request.getParameter("inputPasswordRepetida");
         String nacionalidad = request.getParameter("inputNacionalidad");
-        
+
 
         if (nickname == null || nickname.isEmpty() ||
             nombre == null || nombre.isEmpty() ||
@@ -79,16 +79,16 @@ public class RegistrarTurista extends HttpServlet {
             request.getRequestDispatcher("/registrar-turista.jsp").forward(request, response);
             return;
         }
-		
-        
+
+
         try {
         	usuarioPort.guardarTurista(nickname, nombre, apellido, email, password, fechaStr, nacionalidad);
 			request.setAttribute("mensaje", "Turista registrado correctamente");
-	        
+
         } catch (UsuarioException_Exception e) {
 			request.setAttribute("error", e.getMessage());
 		}
-        
+
         request.getRequestDispatcher("/registrar-turista.jsp").forward(request, response);
 	}
 

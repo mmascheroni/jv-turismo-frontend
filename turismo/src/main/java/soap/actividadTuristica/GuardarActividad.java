@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para guardarActividad complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="guardarActividad">
  *   <complexContent>
@@ -27,8 +27,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "guardarActividad", propOrder = {
@@ -50,11 +50,11 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -62,11 +62,11 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;
@@ -74,11 +74,11 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad descripcion.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getDescripcion() {
         return descripcion;
@@ -86,11 +86,11 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad descripcion.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setDescripcion(String value) {
         this.descripcion = value;
@@ -98,7 +98,7 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public int getDuracionHoras() {
         return duracionHoras;
@@ -106,7 +106,7 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public void setDuracionHoras(int value) {
         this.duracionHoras = value;
@@ -114,7 +114,7 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public double getCostoPorTurista() {
         return costoPorTurista;
@@ -122,7 +122,7 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public void setCostoPorTurista(double value) {
         this.costoPorTurista = value;
@@ -130,11 +130,11 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad ciudad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getCiudad() {
         return ciudad;
@@ -142,11 +142,11 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad ciudad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setCiudad(String value) {
         this.ciudad = value;
@@ -154,11 +154,11 @@ public class GuardarActividad {
 
     /**
      * Obtiene el valor de la propiedad nicknameProveedor.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNicknameProveedor() {
         return nicknameProveedor;
@@ -166,11 +166,11 @@ public class GuardarActividad {
 
     /**
      * Define el valor de la propiedad nicknameProveedor.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNicknameProveedor(String value) {
         this.nicknameProveedor = value;

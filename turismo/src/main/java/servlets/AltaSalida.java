@@ -1,5 +1,8 @@
 package servlets;
 
+import java.io.IOException;
+import java.util.List;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -11,11 +14,8 @@ import soap.actividadTuristica.ActividadTuristicaService;
 import soap.actividadTuristica.ActividadTuristicaServiceService;
 import soap.salidaTuristica.SalidaTuristicaException_Exception;
 import soap.salidaTuristica.SalidaTuristicaService;
+import soap.salidaTuristica.SalidaTuristicaServiceService;
 import soap.usuario.UsuarioDto;
-
-import java.io.IOException;
-import java.time.LocalDate;
-import java.util.List;
 
 
 /**
@@ -31,6 +31,9 @@ public class AltaSalida extends HttpServlet {
     public void init() {
     	ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
     	actividadPort = actividadService.getActividadTuristicaServicePort();
+
+    	SalidaTuristicaServiceService salidadService = new SalidaTuristicaServiceService();
+    	salidaPort = salidadService.getSalidaTuristicaServicePort();
     }
     /**
      * @see HttpServlet#HttpServlet()
@@ -54,10 +57,10 @@ public class AltaSalida extends HttpServlet {
         String nickname = usuario.getNickname();
 
 		try {
-            
+
 			List<ActividadTuristicaDto> actividades = actividadPort.obtenerActividadesPorProveedor(nickname);
             //List<ActividadTuristica> actividades = actividadController.obtenerActividadesAceptadas();
-			
+
             request.setAttribute("actividades", actividades);
             request.getRequestDispatcher("/alta-salida.jsp").forward(request, response);
 
@@ -80,7 +83,7 @@ public class AltaSalida extends HttpServlet {
 
         UsuarioDto usuario = (UsuarioDto) session.getAttribute("usuario");
         String nickname = usuario.getNickname();
-        
+
         try {
             List<ActividadTuristicaDto> actividades = actividadPort.obtenerActividadesPorProveedor(nickname);
             request.setAttribute("actividades", actividades);
@@ -88,14 +91,14 @@ public class AltaSalida extends HttpServlet {
             e2.printStackTrace();
             request.setAttribute("error", "No se pudieron cargar las actividades.");
         }
-        
+
 		String nombreSalida = request.getParameter("nombre");
 	    String lugar = request.getParameter("lugar");
 	    String fechaStr = request.getParameter("fecha");
 	    String horaStr = request.getParameter("hora");
 	    String actividad = request.getParameter("actividad");
 	    String maxTuristasStr = request.getParameter("turistamax");
-	    
+
 	    try {
 	        if (nombreSalida == null || nombreSalida.isEmpty() ||
 	            lugar == null || lugar.isEmpty() ||
@@ -108,7 +111,7 @@ public class AltaSalida extends HttpServlet {
 	            return;
 	        }
 
-	        
+
 	        java.time.LocalDate fecha = java.time.LocalDate.parse(fechaStr);
 	        java.time.LocalTime hora = java.time.LocalTime.parse(horaStr);
 	        int maxTuristas = Integer.parseInt(maxTuristasStr);
@@ -121,7 +124,7 @@ public class AltaSalida extends HttpServlet {
 	            return;
 	        }
 
-	        
+
 	        salidaPort.guardarSalida(
 	            nombreSalida,
 	            maxTuristas,
@@ -131,17 +134,17 @@ public class AltaSalida extends HttpServlet {
 	            actividad
 	        );
 
-	       
+
 	        request.setAttribute("mensaje", "Salida registrada con éxito.");
-	        
-	        
+
+
 	        request.getRequestDispatcher("/alta-salida.jsp").forward(request, response);
 
 	    } catch (SalidaTuristicaException_Exception e) {
 	        e.printStackTrace();
 	        request.setAttribute("error", "Error al registrar la salida: " + e.getMessage());
-	        
-	        
+
+
 	        request.getRequestDispatcher("/alta-salida.jsp").forward(request, response);
 	    }
 	}

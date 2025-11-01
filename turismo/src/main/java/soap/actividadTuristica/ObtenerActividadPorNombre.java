@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para obtenerActividadPorNombre complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="obtenerActividadPorNombre">
  *   <complexContent>
@@ -22,8 +22,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "obtenerActividadPorNombre", propOrder = {
@@ -35,11 +35,11 @@ public class ObtenerActividadPorNombre {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -47,11 +47,11 @@ public class ObtenerActividadPorNombre {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;

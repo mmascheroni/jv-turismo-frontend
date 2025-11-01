@@ -9,9 +9,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para guardarSalidaResponse complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="guardarSalidaResponse">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "guardarSalidaResponse", propOrder = {
@@ -37,11 +37,11 @@ public class GuardarSalidaResponse {
 
     /**
      * Obtiene el valor de la propiedad return.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link SalidaTuristica }
-     *     
+     *
      */
     public SalidaTuristica getReturn() {
         return _return;
@@ -49,11 +49,11 @@ public class GuardarSalidaResponse {
 
     /**
      * Define el valor de la propiedad return.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link SalidaTuristica }
-     *     
+     *
      */
     public void setReturn(SalidaTuristica value) {
         this._return = value;

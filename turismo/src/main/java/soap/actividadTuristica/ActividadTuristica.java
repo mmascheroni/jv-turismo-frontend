@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para actividadTuristica complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="actividadTuristica">
  *   <complexContent>
@@ -28,8 +28,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "actividadTuristica", propOrder = {
@@ -53,11 +53,11 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -65,11 +65,11 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;
@@ -77,11 +77,11 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad descripcion.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getDescripcion() {
         return descripcion;
@@ -89,11 +89,11 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad descripcion.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setDescripcion(String value) {
         this.descripcion = value;
@@ -101,7 +101,7 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public int getDuracionHoras() {
         return duracionHoras;
@@ -109,7 +109,7 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad duracionHoras.
-     * 
+     *
      */
     public void setDuracionHoras(int value) {
         this.duracionHoras = value;
@@ -117,7 +117,7 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public double getCostoPorTurista() {
         return costoPorTurista;
@@ -125,7 +125,7 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public void setCostoPorTurista(double value) {
         this.costoPorTurista = value;
@@ -133,11 +133,11 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad ciudad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getCiudad() {
         return ciudad;
@@ -145,11 +145,11 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad ciudad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setCiudad(String value) {
         this.ciudad = value;
@@ -157,11 +157,11 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad estado.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getEstado() {
         return estado;
@@ -169,11 +169,11 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad estado.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setEstado(String value) {
         this.estado = value;
@@ -181,11 +181,11 @@ public class ActividadTuristica {
 
     /**
      * Obtiene el valor de la propiedad fechaAlta.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaAlta() {
         return fechaAlta;
@@ -193,11 +193,11 @@ public class ActividadTuristica {
 
     /**
      * Define el valor de la propiedad fechaAlta.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaAlta(String value) {
         this.fechaAlta = value;

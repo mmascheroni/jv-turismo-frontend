@@ -64,27 +64,27 @@
 								<div class="card-body">
 									<div class="row">
 										<div class="col-md-6">
-											<h6>${salida.actividad.nombre}</h6>
-											<p class="text-muted">${salida.actividad.descripcion}</p>
+											<h6>${actividad.nombre}</h6>
+											<p class="text-muted">${actividad.descripcion}</p>
 											<ul class="list-unstyled">
 												<li><strong>Duración:</strong>
-													${salida.actividad.duracionHoras} horas</li>
+													${actividad.duracionHoras} horas</li>
 												<li><strong>Costo por Turista:</strong>
-													$${salida.actividad.costoPorTurista}</li>
-												<li><strong>Ciudad:</strong> ${salida.actividad.ciudad}</li>
+													$${actividad.costoPorTurista}</li>
+												<li><strong>Ciudad:</strong> ${actividad.ciudad}</li>
 											</ul>
 										</div>
 										<div class="col-md-6">
-											<c:if test="${not empty salida.actividad.proveedor}">
+											<c:if test="${not empty actividad.proveedor}">
 												<h6>Proveedor</h6>
 												<ul class="list-unstyled">
 													<li><strong>Nombre:</strong>
-														${salida.actividad.proveedor.nombre}
-														${salida.actividad.proveedor.apellido}</li>
+														${proveedor.nombre}
+														${proveedor.apellido}</li>
 													<li><strong>Nickname:</strong>
-														${salida.actividad.proveedor.nickname}</li>
+														${proveedor.nickname}</li>
 													<li><strong>Email:</strong>
-														${salida.actividad.proveedor.email}</li>
+														${proveedor.email}</li>
 												</ul>
 											</c:if>
 										</div>

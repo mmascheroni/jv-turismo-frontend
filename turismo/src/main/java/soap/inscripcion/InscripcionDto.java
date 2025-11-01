@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para inscripcionDto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="inscripcionDto">
  *   <complexContent>
@@ -27,8 +27,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "inscripcionDto", propOrder = {
@@ -50,7 +50,7 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad cantTuristas.
-     * 
+     *
      */
     public int getCantTuristas() {
         return cantTuristas;
@@ -58,7 +58,7 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad cantTuristas.
-     * 
+     *
      */
     public void setCantTuristas(int value) {
         this.cantTuristas = value;
@@ -66,7 +66,7 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad costo.
-     * 
+     *
      */
     public double getCosto() {
         return costo;
@@ -74,7 +74,7 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad costo.
-     * 
+     *
      */
     public void setCosto(double value) {
         this.costo = value;
@@ -82,11 +82,11 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad fechaInscripcion.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaInscripcion() {
         return fechaInscripcion;
@@ -94,11 +94,11 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad fechaInscripcion.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaInscripcion(String value) {
         this.fechaInscripcion = value;
@@ -106,11 +106,11 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad id.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link Long }
-     *     
+     *
      */
     public Long getId() {
         return id;
@@ -118,11 +118,11 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad id.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link Long }
-     *     
+     *
      */
     public void setId(Long value) {
         this.id = value;
@@ -130,11 +130,11 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad salida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getSalida() {
         return salida;
@@ -142,11 +142,11 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad salida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setSalida(String value) {
         this.salida = value;
@@ -154,11 +154,11 @@ public class InscripcionDto {
 
     /**
      * Obtiene el valor de la propiedad turista.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getTurista() {
         return turista;
@@ -166,11 +166,11 @@ public class InscripcionDto {
 
     /**
      * Define el valor de la propiedad turista.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setTurista(String value) {
         this.turista = value;

@@ -72,6 +72,11 @@ if (session.getAttribute("estado_sesion") == null) {
 						<!-- Opciones cargadas por AJAX -->
 					</select>
 				</div>
+				
+				<div class="mb-3">
+					<label for="cantitadTuristas" class="form-label">Cantidad Turistas a Inscribir</label>
+					<input type="number" class="form-control" id="cantidadTuristas" name="cantidadTuristas" min="1" placeholder="Ingrese cantidad a inscribir" required>
+				</div>
 
 				<!-- Turista -->
 				<div class="mb-3">

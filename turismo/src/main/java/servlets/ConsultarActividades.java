@@ -1,5 +1,8 @@
 package servlets;
 
+import java.io.IOException;
+import java.util.List;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -10,9 +13,6 @@ import soap.actividadTuristica.ActividadTuristicaException_Exception;
 import soap.actividadTuristica.ActividadTuristicaService;
 import soap.actividadTuristica.ActividadTuristicaServiceService;
 
-import java.io.IOException;
-import java.util.List;
-
 
 /**
  * Servlet implementation class ConsultarActividades
@@ -20,16 +20,16 @@ import java.util.List;
 @WebServlet("/consultar-actividades")
 public class ConsultarActividades extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-	
+
 	private ActividadTuristicaService actividadPort;
-	
+
 	@Override
     public void init() {
 	 	ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
 	 	actividadPort = actividadService.getActividadTuristicaServicePort();
     }
-      
-       
+
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -53,7 +53,7 @@ public class ConsultarActividades extends HttpServlet {
             	 List<ActividadTuristicaDto> actividades = actividadPort.obtenerActividadesAceptadas(); //Si no es proveedor
             	 request.setAttribute("actividades", actividades);
             }
-            
+
             request.getRequestDispatcher("/consultar-actividades.jsp").forward(request, response);
 
         } catch (ActividadTuristicaException_Exception e) {

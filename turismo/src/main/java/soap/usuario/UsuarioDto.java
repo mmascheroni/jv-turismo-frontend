@@ -9,9 +9,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para usuarioDto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="usuarioDto">
  *   <complexContent>
@@ -27,8 +27,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "usuarioDto", propOrder = {
@@ -52,11 +52,11 @@ public abstract class UsuarioDto {
 
     /**
      * Obtiene el valor de la propiedad apellido.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getApellido() {
         return apellido;
@@ -64,11 +64,11 @@ public abstract class UsuarioDto {
 
     /**
      * Define el valor de la propiedad apellido.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setApellido(String value) {
         this.apellido = value;
@@ -76,11 +76,11 @@ public abstract class UsuarioDto {
 
     /**
      * Obtiene el valor de la propiedad email.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getEmail() {
         return email;
@@ -88,11 +88,11 @@ public abstract class UsuarioDto {
 
     /**
      * Define el valor de la propiedad email.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setEmail(String value) {
         this.email = value;
@@ -100,11 +100,11 @@ public abstract class UsuarioDto {
 
     /**
      * Obtiene el valor de la propiedad fechaNac.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaNac() {
         return fechaNac;
@@ -112,11 +112,11 @@ public abstract class UsuarioDto {
 
     /**
      * Define el valor de la propiedad fechaNac.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaNac(String value) {
         this.fechaNac = value;
@@ -124,11 +124,11 @@ public abstract class UsuarioDto {
 
     /**
      * Obtiene el valor de la propiedad nickname.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNickname() {
         return nickname;
@@ -136,11 +136,11 @@ public abstract class UsuarioDto {
 
     /**
      * Define el valor de la propiedad nickname.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNickname(String value) {
         this.nickname = value;
@@ -148,11 +148,11 @@ public abstract class UsuarioDto {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -160,11 +160,11 @@ public abstract class UsuarioDto {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;

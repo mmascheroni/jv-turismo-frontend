@@ -9,9 +9,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para turistaYaInscriptoResponse complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="turistaYaInscriptoResponse">
  *   <complexContent>
@@ -23,8 +23,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "turistaYaInscriptoResponse", propOrder = {
@@ -37,7 +37,7 @@ public class TuristaYaInscriptoResponse {
 
     /**
      * Obtiene el valor de la propiedad return.
-     * 
+     *
      */
     public boolean isReturn() {
         return _return;
@@ -45,7 +45,7 @@ public class TuristaYaInscriptoResponse {
 
     /**
      * Define el valor de la propiedad return.
-     * 
+     *
      */
     public void setReturn(boolean value) {
         this._return = value;

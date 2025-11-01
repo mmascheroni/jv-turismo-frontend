@@ -1,5 +1,7 @@
 package servlets;
 
+import java.io.IOException;
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -9,8 +11,6 @@ import soap.usuario.UsuarioException_Exception;
 import soap.usuario.UsuarioService;
 import soap.usuario.UsuarioService_Service;
 
-import java.io.IOException;
-
 
 /**
  * Servlet implementation class RegistrarProveedor
@@ -19,13 +19,13 @@ import java.io.IOException;
 public class RegistrarProveedor extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private UsuarioService usuarioPort;
-	
+
 	@Override
     public void init() {
        UsuarioService_Service usuarioService = new UsuarioService_Service();
        usuarioPort = usuarioService.getUsuarioServicePort();
     }
-       
+
     /**
      * @see HttpServlet#HttpServlet()
      */
@@ -33,7 +33,7 @@ public class RegistrarProveedor extends HttpServlet {
         super();
         // TODO Auto-generated constructor stub
     }
-    
+
 
 	/**
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
@@ -44,7 +44,7 @@ public class RegistrarProveedor extends HttpServlet {
 	}*/
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
     	request.getRequestDispatcher("/registrar-proveedor.jsp").forward(request, response);
-         
+
     }
 
 	/**
@@ -60,7 +60,7 @@ public class RegistrarProveedor extends HttpServlet {
         String passwordRepetida = request.getParameter("inputPasswordRepetida");
         String sitioWeb = request.getParameter("inputSitioWeb");
         String descripcion = request.getParameter("textareaDescripcion");
-        
+
         if (nickname == null || nickname.isEmpty() ||
             nombre == null || nombre.isEmpty() ||
             apellido == null || apellido.isEmpty() ||
@@ -73,16 +73,16 @@ public class RegistrarProveedor extends HttpServlet {
 	            request.setAttribute("error", "Todos los campos son obligatorios");
 	            request.getRequestDispatcher("/registrar-proveedor.jsp").forward(request, response);
 	            return;
-        } 
+        }
 
- 
+
         if (!password.equals(passwordRepetida)) {
             request.setAttribute("error", "Las contraseñas no coinciden");
             request.getRequestDispatcher("/registrar-proveedor.jsp").forward(request, response);
             return;
         }
-            
-        
+
+
         try {
         	usuarioPort.guardarProveedor(nickname, nombre, apellido, email, password, fechaStr, descripcion, sitioWeb);
 			request.setAttribute("mensaje", "Proveedor registrado correctamente");

@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para salidaTuristicaDto complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="salidaTuristicaDto">
  *   <complexContent>
@@ -29,8 +29,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "salidaTuristicaDto", propOrder = {
@@ -56,11 +56,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad actividad.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getActividad() {
         return actividad;
@@ -68,11 +68,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad actividad.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setActividad(String value) {
         this.actividad = value;
@@ -80,7 +80,7 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad cantidadMaxTuristas.
-     * 
+     *
      */
     public int getCantidadMaxTuristas() {
         return cantidadMaxTuristas;
@@ -88,7 +88,7 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad cantidadMaxTuristas.
-     * 
+     *
      */
     public void setCantidadMaxTuristas(int value) {
         this.cantidadMaxTuristas = value;
@@ -96,7 +96,7 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public double getCostoPorTurista() {
         return costoPorTurista;
@@ -104,7 +104,7 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad costoPorTurista.
-     * 
+     *
      */
     public void setCostoPorTurista(double value) {
         this.costoPorTurista = value;
@@ -112,11 +112,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad fechaAlta.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaAlta() {
         return fechaAlta;
@@ -124,11 +124,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad fechaAlta.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaAlta(String value) {
         this.fechaAlta = value;
@@ -136,11 +136,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad fechaSalida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaSalida() {
         return fechaSalida;
@@ -148,11 +148,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad fechaSalida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaSalida(String value) {
         this.fechaSalida = value;
@@ -160,11 +160,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad horaSalida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getHoraSalida() {
         return horaSalida;
@@ -172,11 +172,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad horaSalida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setHoraSalida(String value) {
         this.horaSalida = value;
@@ -184,11 +184,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad lugarSalida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getLugarSalida() {
         return lugarSalida;
@@ -196,11 +196,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad lugarSalida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setLugarSalida(String value) {
         this.lugarSalida = value;
@@ -208,11 +208,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -220,11 +220,11 @@ public class SalidaTuristicaDto {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;

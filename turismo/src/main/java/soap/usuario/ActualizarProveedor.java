@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para ActualizarProveedor complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="ActualizarProveedor">
  *   <complexContent>
@@ -29,8 +29,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ActualizarProveedor", propOrder = {
@@ -56,11 +56,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad nickname.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNickname() {
         return nickname;
@@ -68,11 +68,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad nickname.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNickname(String value) {
         this.nickname = value;
@@ -80,11 +80,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad nombre.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombre() {
         return nombre;
@@ -92,11 +92,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad nombre.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombre(String value) {
         this.nombre = value;
@@ -104,11 +104,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad apellido.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getApellido() {
         return apellido;
@@ -116,11 +116,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad apellido.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setApellido(String value) {
         this.apellido = value;
@@ -128,11 +128,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad email.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getEmail() {
         return email;
@@ -140,11 +140,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad email.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setEmail(String value) {
         this.email = value;
@@ -152,11 +152,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad password.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getPassword() {
         return password;
@@ -164,11 +164,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad password.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setPassword(String value) {
         this.password = value;
@@ -176,11 +176,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad fechaNac.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getFechaNac() {
         return fechaNac;
@@ -188,11 +188,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad fechaNac.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setFechaNac(String value) {
         this.fechaNac = value;
@@ -200,11 +200,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad descripcionGeneral.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getDescripcionGeneral() {
         return descripcionGeneral;
@@ -212,11 +212,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad descripcionGeneral.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setDescripcionGeneral(String value) {
         this.descripcionGeneral = value;
@@ -224,11 +224,11 @@ public class ActualizarProveedor {
 
     /**
      * Obtiene el valor de la propiedad linkSitioWeb.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getLinkSitioWeb() {
         return linkSitioWeb;
@@ -236,11 +236,11 @@ public class ActualizarProveedor {
 
     /**
      * Define el valor de la propiedad linkSitioWeb.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setLinkSitioWeb(String value) {
         this.linkSitioWeb = value;

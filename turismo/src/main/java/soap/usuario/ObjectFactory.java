@@ -2,24 +2,25 @@
 package soap.usuario;
 
 import javax.xml.namespace.QName;
+
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.annotation.XmlElementDecl;
 import jakarta.xml.bind.annotation.XmlRegistry;
 
 
 /**
- * This object contains factory methods for each 
- * Java content interface and Java element interface 
- * generated in the soap.usuario package. 
- * <p>An ObjectFactory allows you to programatically 
- * construct new instances of the Java representation 
- * for XML content. The Java representation of XML 
- * content can consist of schema derived interfaces 
- * and classes representing the binding of schema 
- * type definitions, element declarations and model 
- * groups.  Factory methods for each of these are 
+ * This object contains factory methods for each
+ * Java content interface and Java element interface
+ * generated in the soap.usuario package.
+ * <p>An ObjectFactory allows you to programatically
+ * construct new instances of the Java representation
+ * for XML content. The Java representation of XML
+ * content can consist of schema derived interfaces
+ * and classes representing the binding of schema
+ * type definitions, element declarations and model
+ * groups.  Factory methods for each of these are
  * provided in this class.
- * 
+ *
  */
 @XmlRegistry
 public class ObjectFactory {
@@ -44,14 +45,14 @@ public class ObjectFactory {
 
     /**
      * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: soap.usuario
-     * 
+     *
      */
     public ObjectFactory() {
     }
 
     /**
      * Create an instance of {@link ActualizarProveedor }
-     * 
+     *
      * @return
      *     the new instance of {@link ActualizarProveedor }
      */
@@ -61,7 +62,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ActualizarProveedorResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link ActualizarProveedorResponse }
      */
@@ -71,7 +72,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ActualizarTurista }
-     * 
+     *
      * @return
      *     the new instance of {@link ActualizarTurista }
      */
@@ -81,7 +82,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ActualizarTuristaResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link ActualizarTuristaResponse }
      */
@@ -91,7 +92,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link EliminarUsuario }
-     * 
+     *
      * @return
      *     the new instance of {@link EliminarUsuario }
      */
@@ -101,7 +102,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link EliminarUsuarioResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link EliminarUsuarioResponse }
      */
@@ -111,7 +112,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link GuardarProveedor }
-     * 
+     *
      * @return
      *     the new instance of {@link GuardarProveedor }
      */
@@ -121,7 +122,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link GuardarProveedorResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link GuardarProveedorResponse }
      */
@@ -131,7 +132,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link GuardarTurista }
-     * 
+     *
      * @return
      *     the new instance of {@link GuardarTurista }
      */
@@ -141,7 +142,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link GuardarTuristaResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link GuardarTuristaResponse }
      */
@@ -151,7 +152,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ObtenerListaUsuarios }
-     * 
+     *
      * @return
      *     the new instance of {@link ObtenerListaUsuarios }
      */
@@ -161,7 +162,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ObtenerListaUsuariosResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link ObtenerListaUsuariosResponse }
      */
@@ -171,7 +172,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ObtenerUsuario }
-     * 
+     *
      * @return
      *     the new instance of {@link ObtenerUsuario }
      */
@@ -181,7 +182,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ObtenerUsuarioResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link ObtenerUsuarioResponse }
      */
@@ -191,7 +192,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link UsuarioException }
-     * 
+     *
      * @return
      *     the new instance of {@link UsuarioException }
      */
@@ -201,7 +202,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link IniciarSesion }
-     * 
+     *
      * @return
      *     the new instance of {@link IniciarSesion }
      */
@@ -211,7 +212,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link IniciarSesionResponse }
-     * 
+     *
      * @return
      *     the new instance of {@link IniciarSesionResponse }
      */
@@ -221,7 +222,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link TuristaDto }
-     * 
+     *
      * @return
      *     the new instance of {@link TuristaDto }
      */
@@ -231,7 +232,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link ProveedorDto }
-     * 
+     *
      * @return
      *     the new instance of {@link ProveedorDto }
      */
@@ -241,7 +242,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ActualizarProveedor }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -254,7 +255,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ActualizarProveedorResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -267,7 +268,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ActualizarTurista }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -280,7 +281,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ActualizarTuristaResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -293,7 +294,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link EliminarUsuario }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -306,7 +307,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link EliminarUsuarioResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -319,7 +320,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link GuardarProveedor }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -332,7 +333,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link GuardarProveedorResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -345,7 +346,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link GuardarTurista }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -358,7 +359,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link GuardarTuristaResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -371,7 +372,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ObtenerListaUsuarios }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -384,7 +385,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ObtenerListaUsuariosResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -397,7 +398,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ObtenerUsuario }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -410,7 +411,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ObtenerUsuarioResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -423,7 +424,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link UsuarioException }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -436,7 +437,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link IniciarSesion }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return
@@ -449,7 +450,7 @@ public class ObjectFactory {
 
     /**
      * Create an instance of {@link JAXBElement }{@code <}{@link IniciarSesionResponse }{@code >}
-     * 
+     *
      * @param value
      *     Java instance representing xml element's value.
      * @return

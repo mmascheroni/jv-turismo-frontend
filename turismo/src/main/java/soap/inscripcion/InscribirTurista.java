@@ -8,9 +8,9 @@ import jakarta.xml.bind.annotation.XmlType;
 
 /**
  * <p>Clase Java para inscribirTurista complex type.
- * 
+ *
  * <p>El siguiente fragmento de esquema especifica el contenido que se espera que haya en esta clase.
- * 
+ *
  * <pre>{@code
  * <complexType name="inscribirTurista">
  *   <complexContent>
@@ -24,8 +24,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *   </complexContent>
  * </complexType>
  * }</pre>
- * 
- * 
+ *
+ *
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "inscribirTurista", propOrder = {
@@ -41,11 +41,11 @@ public class InscribirTurista {
 
     /**
      * Obtiene el valor de la propiedad nicknameTurista.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNicknameTurista() {
         return nicknameTurista;
@@ -53,11 +53,11 @@ public class InscribirTurista {
 
     /**
      * Define el valor de la propiedad nicknameTurista.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNicknameTurista(String value) {
         this.nicknameTurista = value;
@@ -65,11 +65,11 @@ public class InscribirTurista {
 
     /**
      * Obtiene el valor de la propiedad nombreSalida.
-     * 
+     *
      * @return
      *     possible object is
      *     {@link String }
-     *     
+     *
      */
     public String getNombreSalida() {
         return nombreSalida;
@@ -77,11 +77,11 @@ public class InscribirTurista {
 
     /**
      * Define el valor de la propiedad nombreSalida.
-     * 
+     *
      * @param value
      *     allowed object is
      *     {@link String }
-     *     
+     *
      */
     public void setNombreSalida(String value) {
         this.nombreSalida = value;
@@ -89,7 +89,7 @@ public class InscribirTurista {
 
     /**
      * Obtiene el valor de la propiedad cantidad.
-     * 
+     *
      */
     public int getCantidad() {
         return cantidad;
@@ -97,7 +97,7 @@ public class InscribirTurista {
 
     /**
      * Define el valor de la propiedad cantidad.
-     * 
+     *
      */
     public void setCantidad(int value) {
         this.cantidad = value;
