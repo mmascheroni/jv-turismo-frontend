@@ -31,7 +31,7 @@
 
 			<c:choose>
 				<c:when test="${paso == '1'}">
-					<!-- Paso 1: Selección de Actividad -->
+					
 					<div class="card">
 						<div class="card-header">
 							<h4 class="mb-0">Paso 1: Seleccione una Actividad Confirmada</h4>
@@ -70,7 +70,7 @@
 				</c:when>
 
 				<c:when test="${paso == '2'}">
-					<!-- Paso 2: Selección de Salida -->
+					
 					<div class="card">
 						<div class="card-header">
 							<h4 class="mb-0">Paso 2: Seleccione una Salida</h4>
@@ -133,7 +133,7 @@
 		</div>
 
 		<script>
-    // Auto-ocultar alertas después de 8 segundos
+    
     document.querySelectorAll('.alert').forEach(div => {
         if (div.textContent.trim() === '') {
             div.style.display = 'none';
@@ -142,7 +142,7 @@
         }
     });
 
-    // Validación del formulario
+    
     document.querySelectorAll('form').forEach(form => {
         form.addEventListener('submit', function(e) {
             const select = this.querySelector('select[required]');

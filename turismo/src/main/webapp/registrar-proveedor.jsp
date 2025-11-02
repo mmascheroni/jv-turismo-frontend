@@ -9,7 +9,7 @@
 
     <link rel="shortcut icon" href="assets/pacman-icon-15.png" />
 
-    <!-- Bootstrap 5 -->
+   
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
           rel="stylesheet"
           integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
@@ -17,14 +17,14 @@
 </head>
 <body class="bg-light d-flex flex-column min-vh-100">
 
-    <!-- Header -->
+   
     <header class="bg-dark py-3 mb-4">
         <div class="container text-center">
             <h1 class="text-light mb-0">Turismo UY</h1>
         </div>
     </header>
 
-    <!-- Main -->
+   
     <main class="flex-grow-1 d-flex align-items-center py-5">
         <div class="container my-4">
             <div class="row justify-content-center">
@@ -95,7 +95,7 @@
 
                                 <button type="submit" class="btn btn-success w-100 mt-2">Crear Cuenta</button>
 
-                                <!-- ✅ Mensajes dinámicos -->
+                               
                                 <c:if test="${not empty mensaje}">
                                     <div class="alert alert-success mt-3 mb-0" role="alert">
                                         ${mensaje}
@@ -111,7 +111,7 @@
                                 </c:if>
                             </form>
 
-                            <!-- Enlaces adicionales -->
+                            
                             <div class="mt-4 text-center">
                                 <a href="<%=request.getContextPath()%>/index" class="d-block mb-2 text-decoration-none">
                                     ¿Ya tienes una cuenta? <strong>Inicia sesión aquí</strong>
@@ -127,17 +127,17 @@
         </div>
     </main>
 
-    <!-- Footer -->
+   
     <footer class="mt-auto py-3 bg-dark text-center text-light">
         <small>&copy; 2025 Turismo UY. Todos los derechos reservados.</small>
     </footer>
 
-    <!-- Bootstrap JS -->
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
             crossorigin="anonymous"></script>
 
-    <!-- Validación y ocultar alertas -->
+   
     <script>
         (() => {
             'use strict';
@@ -153,7 +153,7 @@
             });
         })();
 
-        // Ocultar mensajes automáticamente
+        
         document.addEventListener('DOMContentLoaded', () => {
             const alerts = document.querySelectorAll('.alert');
             alerts.forEach(alert => {

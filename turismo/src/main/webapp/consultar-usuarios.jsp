@@ -31,7 +31,7 @@ if (session.getAttribute("estado_sesion") == null) {
 					<div class="alert alert-info text-center shadow-sm">No hay usuarios registrados.</div>
 				</c:when>
 				<c:otherwise>
-					<!-- Contenedor responsivo -->
+					
 					<div class="table-responsive shadow-sm rounded-3">
 						<table class="table table-hover table-striped align-middle text-center mb-0">
 							<thead class="table-dark">

@@ -55,7 +55,7 @@
 							</div>
 						</div>
 
-						<!-- Información de la Actividad Asociada -->
+						
 						<c:if test="${not empty salida.actividad}">
 							<div class="card mt-4">
 								<div class="card-header">
@@ -108,13 +108,13 @@
 		</div>
 
 		<script>
-    // Auto-ocultar alertas después de 8 segundos
-    document.querySelectorAll('.alert').forEach(div => {
-        if (div.textContent.trim() !== '') {
-            setTimeout(() => div.style.display = 'none', 8000);
-        }
-    });
-</script>
+   
+		    document.querySelectorAll('.alert').forEach(div => {
+		        if (div.textContent.trim() !== '') {
+		            setTimeout(() => div.style.display = 'none', 8000);
+		        }
+		    });
+		</script>
 	</main>
 	<jsp:include page="templates/footer.jsp" />
 </body>

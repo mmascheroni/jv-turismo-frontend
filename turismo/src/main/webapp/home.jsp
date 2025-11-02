@@ -43,9 +43,9 @@
 			</c:choose>
 		</div>
 		<br><br><br><br>
-		<!-- Imagen centrada en la página -->
-        <div class="image-container">
-            <img src="<%= request.getContextPath() %>/assets/turismo.png" alt="Imagen de bienvenida" />
+		
+        <div class="image-container text-center">
+            <img src="<%= request.getContextPath() %>/assets/turismo.png" class="img-fluid w-100 vh-100 object-fit-cover" alt="Imagen de bienvenida" />
         </div>
 	</main>
 	<jsp:include page="templates/footer.jsp" />

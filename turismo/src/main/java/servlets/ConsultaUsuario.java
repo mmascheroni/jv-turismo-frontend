@@ -1,6 +1,7 @@
 package servlets;
 
 import java.io.IOException;
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -14,6 +15,14 @@ import soap.actividadTuristica.ActividadTuristicaDto;
 import soap.actividadTuristica.ActividadTuristicaException_Exception;
 import soap.actividadTuristica.ActividadTuristicaService;
 import soap.actividadTuristica.ActividadTuristicaServiceService;
+import soap.inscripcion.InscripcionDto;
+import soap.inscripcion.InscripcionException_Exception;
+import soap.inscripcion.InscripcionService;
+import soap.inscripcion.InscripcionServiceService;
+import soap.salidaTuristica.SalidaTuristicaDto;
+import soap.salidaTuristica.SalidaTuristicaException_Exception;
+import soap.salidaTuristica.SalidaTuristicaService;
+import soap.salidaTuristica.SalidaTuristicaServiceService;
 import soap.usuario.ProveedorDto;
 import soap.usuario.TuristaDto;
 import soap.usuario.UsuarioDto;
@@ -29,6 +38,8 @@ public class ConsultaUsuario extends HttpServlet {
 	private static final long serialVersionUID = 1L;
 	private UsuarioService usuarioPort;
 	private ActividadTuristicaService  actividadPort;
+	private InscripcionService inscripcionPort;
+	private SalidaTuristicaService salidaPort;
 
 	@Override
     public void init() {
@@ -37,7 +48,12 @@ public class ConsultaUsuario extends HttpServlet {
 
        ActividadTuristicaServiceService actividadService = new ActividadTuristicaServiceService();
        actividadPort = actividadService.getActividadTuristicaServicePort();
-
+       
+       InscripcionServiceService inscripcionService = new InscripcionServiceService();
+       inscripcionPort = inscripcionService.getInscripcionServicePort();
+       
+       SalidaTuristicaServiceService salidaService = new SalidaTuristicaServiceService();
+       salidaPort = salidaService.getSalidaTuristicaServicePort();
 	}
 
 
@@ -80,6 +96,38 @@ public class ConsultaUsuario extends HttpServlet {
                     request.setAttribute("mensajeActividades", e.getMessage());
                 }
             }
+            
+            
+            if (usuario instanceof TuristaDto) {
+                try {
+                    List<InscripcionDto> inscripciones = inscripcionPort.obtenerInscripcionesPorTurista(nickname);
+
+                   
+                    List<Map<String, Object>> inscripcionesConSalida = new ArrayList<>();
+
+                    for (InscripcionDto insc : inscripciones) {
+                        try {
+                            
+                            SalidaTuristicaDto salida = salidaPort.obtenerSalidaPorNombre(insc.getSalida());
+
+                            
+                            Map<String, Object> data = new HashMap<>();
+                            data.put("inscripcion", insc);
+                            data.put("salida", salida);
+
+                            inscripcionesConSalida.add(data);
+                        } catch (SalidaTuristicaException_Exception e) {
+                            System.err.println("No se pudo obtener salida para la inscripción " + insc.getSalida());
+                        }
+                    }
+
+                    request.setAttribute("inscripcionSalidasTurista", inscripcionesConSalida);
+
+                } catch (InscripcionException_Exception e) {
+                    request.setAttribute("mensajeInscripcionSalidas", e.getMessage());
+                }
+            }
+
 
             request.getRequestDispatcher("/consulta-usuario.jsp").forward(request, response);
         } catch (Exception e) {

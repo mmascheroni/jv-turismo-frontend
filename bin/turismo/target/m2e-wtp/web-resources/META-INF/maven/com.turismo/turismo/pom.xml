@@ -60,6 +60,8 @@
 		    <scope>provided</scope>
 		</dependency>
 		
+		 
+		
 		<!-- JSTL (para etiquetas <c:...> en JSP) -->
 		<dependency>
 		    <groupId>org.glassfish.web</groupId>
@@ -80,6 +82,13 @@
             <artifactId>jakarta.annotation-api</artifactId>
             <version>2.1.1</version>
         </dependency>
+        
+        <!-- https://mvnrepository.com/artifact/jakarta.servlet.jsp.jstl/jakarta.servlet.jsp.jstl-api -->
+		<dependency>
+		    <groupId>jakarta.servlet.jsp.jstl</groupId>
+		    <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+		    <version>3.0.1</version>
+		</dependency>
     </dependencies>
   <build>
     <finalName>turismo</finalName>

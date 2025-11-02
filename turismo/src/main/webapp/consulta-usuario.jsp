@@ -23,7 +23,7 @@
         <div class="container">
             <h2 class="text-center mb-4 fw-semibold text-primary">Detalles del Usuario</h2>
 
-            <!-- INFORMACIÓN DEL USUARIO -->
+           
             <c:if test="${not empty usuario}">
                 <div class="card shadow-sm mb-4">
                     <div class="card-body">
@@ -55,12 +55,12 @@
                 </div>
             </c:if>
 
-            <!-- MENSAJE DE ERROR -->
+            
             <c:if test="${not empty error}">
                 <div class="alert alert-danger mt-3">${error}</div>
             </c:if>
 
-            <!-- ACTIVIDADES DEL PROVEEDOR -->
+          
             <c:if test="${usuarioMap[usuario.nickname] == 'Proveedor'}">
                 <section class="pt-3">
                     <h4 class="mb-3 text-secondary fw-semibold">Actividades Turísticas</h4>
@@ -117,6 +117,58 @@
                     </c:if>
                 </section>
             </c:if>
+            
+            
+            <c:if test="${usuarioMap[usuario.nickname] == 'Turista'}">
+			    <section class="pt-3">
+			        <h4 class="mb-3 text-secondary fw-semibold">Salidas en las que está inscripto</h4>
+			
+			        <c:if test="${not empty mensajeInscripcionSalidas}">
+			            <div class="alert alert-info">${mensajeInscripcionSalidas}</div>
+			        </c:if>
+			
+			        <c:if test="${not empty inscripcionSalidasTurista}">
+			            <div class="table-responsive shadow-sm rounded-3">
+			                <table class="table table-hover table-striped align-middle text-center mb-0">
+			                    <thead class="table-dark">
+			                        <tr>
+			                            <th>Salida</th>
+			                            <th>Fecha de Salida</th>
+			                            <th>Lugar</th>
+			
+			                           
+			                            <c:if test="${sessionScope.usuario.nickname == usuario.nickname}">
+			                                <th>Fecha de Inscripción</th>
+			                                <th>Cantidad Turistas</th>
+			                                <th>Costo Total</th>
+			                            </c:if>
+			                        </tr>
+			                    </thead>
+			                    <tbody class="table-group-divider">
+			                        <c:forEach var="item" items="${inscripcionSalidasTurista}">
+			                            <tr role="button"
+			                                onclick="window.location='${pageContext.request.contextPath}/detalle-salida?salida=${item.salida.nombre}'">
+			                                <td>${item.salida.nombre}</td>
+			                                <td>${item.salida.fechaSalida}</td>
+			                                <td>${item.salida.lugarSalida}</td>
+			
+			                                
+			                                <c:if test="${sessionScope.usuario.nickname == usuario.nickname}">
+			                                    <td>${item.inscripcion.fechaInscripcion}</td>
+			                                    <td>${item.inscripcion.cantTuristas}</td>
+			                                    <td>$ ${item.inscripcion.costo}</td>
+			                                </c:if>
+			                            </tr>
+			                        </c:forEach>
+			                    </tbody>
+			                </table>
+			            </div>
+			        </c:if>
+			
+			    </section>
+			</c:if>
+
+
         </div>
     </main>
 
